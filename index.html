@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruna Mafra · portfólio UGC</title>
+<meta name="description" content="Bruna Mafra, UGC creator de beleza, skincare, moda e mais. Conteúdos autênticos que geram desejo, conexão e intenção de compra.">
+
+<!-- Prévia do link no WhatsApp. Depois de publicar, troque MEU-LINK pelo endereço do site (ex.: brunamafra.vercel.app) -->
+<meta property="og:title" content="Bruna Mafra · portfólio UGC">
+<meta property="og:description" content="Conteúdos autênticos que geram desejo, conexão e intenção de compra.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://MEU-LINK/">
+<meta property="og:image" content="https://MEU-LINK/midia/capa.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --branco:#FFFFFF; --cinza:#F6F6F4; --linha:#E2E2DD;
+  --titulo:#141414; --texto:#2B2B2B; --apoio:#6B6B66;
+  --roxo:#6B3BF8; --lavanda:#F0EBFF;
+  --r-foto:24px; --r-video:16px; --r-card:20px;
+  --menu:68px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:'Poppins',system-ui,sans-serif;font-size:15px;line-height:1.6;color:var(--texto);background:var(--branco);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3{color:var(--titulo);font-weight:600;letter-spacing:-0.04em;line-height:1.1}
+h2{font-size:clamp(28px,3.4vw,44px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+section{padding:96px 0;scroll-margin-top:var(--menu)}
+.alt{background:var(--cinza)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--roxo);background:var(--lavanda);padding:6px 14px;border-radius:999px;letter-spacing:0;line-height:1.4}
+.cab{margin-bottom:40px}
+.cab .tag{margin-bottom:16px}
+.cab p{color:var(--apoio);margin-top:12px;max-width:560px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;padding:13px 24px;border-radius:999px;border:1px solid transparent;transition:background .15s,border-color .15s;white-space:nowrap}
+.btn-p{background:var(--titulo);color:#fff}
+.btn-p:hover{background:#000}
+.btn-s{background:#fff;color:var(--titulo);border-color:var(--linha)}
+.btn-s:hover{border-color:#bdbdb6}
+.btn svg{width:18px;height:18px;flex:none}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Lacunas (espaço listrado enquanto falta o arquivo/texto) */
+.lacuna{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;
+  background:repeating-linear-gradient(135deg,#F1F1EE 0 12px,#E8E8E3 12px 24px);color:var(--apoio)}
+.lacuna svg{width:30px;height:30px;color:#8a8a84}
+.dica{display:inline-block;font-size:13px;line-height:1.45;color:#45453f;background:#fff;border:1px solid var(--linha);padding:7px 12px;border-radius:12px;max-width:260px}
+.lacuna-txt{position:relative;border-radius:16px;min-height:120px;margin:4px 0 20px}
+.dica-inline{font-size:13px;color:var(--apoio);font-style:italic}
+
+/* Menu */
+.menu{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linha)}
+.menu .wrap{height:var(--menu);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-weight:700;font-size:18px;color:var(--titulo);letter-spacing:-0.03em}
+.logo i{color:var(--roxo);font-style:normal}
+.links{display:flex;align-items:center;gap:28px}
+.links a{font-size:14px;color:var(--apoio);font-weight:500}
+.links a:hover{color:var(--titulo)}
+.menu .btn{padding:10px 18px;font-size:14px}
+.menu-dir{display:flex;align-items:center;gap:12px}
+.abre-menu{display:none;width:40px;height:40px;border:1px solid var(--linha);border-radius:999px;align-items:center;justify-content:center}
+.abre-menu svg{width:18px;height:18px}
+
+/* Capa */
+.capa{padding:64px 0 88px}
+.capa-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.capa h1{font-size:clamp(48px,6.6vw,88px);font-weight:700;letter-spacing:-0.045em;line-height:.98;margin:20px 0 16px}
+.capa .nichos-linha{font-size:16px;color:var(--apoio);font-weight:500}
+.capa .frase{font-size:18px;color:var(--texto);margin:16px 0 32px;max-width:480px;line-height:1.5}
+.provas{display:flex;margin-bottom:36px}
+.provas div{padding:0 28px;border-left:1px solid var(--linha)}
+.provas div:first-child{padding-left:0;border-left:0}
+.provas b{display:block;font-size:26px;font-weight:700;color:var(--titulo);letter-spacing:-0.03em;line-height:1.2}
+.provas span{font-size:13px;color:var(--apoio)}
+.foto{position:relative;border-radius:var(--r-foto);overflow:hidden;background:var(--cinza)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.capa-foto-box{position:relative;justify-self:end;width:100%;max-width:460px}
+.capa-foto-box .foto{aspect-ratio:4/5}
+
+/* Selo Brilho */
+.selo{position:absolute;left:-34px;bottom:32px;width:132px;height:132px;border-radius:50%;background:#fff;border:1px solid var(--linha);display:flex;align-items:center;justify-content:center;z-index:2}
+.selo svg.giro{position:absolute;inset:0;width:100%;height:100%;animation:gira 26s linear infinite}
+.selo text{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;fill:var(--titulo);letter-spacing:.06em}
+.selo .centro{width:50px;height:50px;border-radius:50%;background:var(--lavanda);color:var(--roxo);display:flex;align-items:center;justify-content:center;font-size:20px}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.sobre-grid .foto{aspect-ratio:4/5}
+.sobre-txt h2{margin:16px 0 20px}
+.sobre-txt p{margin-bottom:14px;max-width:560px}
+.difs{list-style:none;margin:28px 0 32px;display:grid;gap:16px}
+.difs li{display:flex;gap:14px;align-items:flex-start}
+.difs .ck{flex:none;width:26px;height:26px;border-radius:50%;background:var(--titulo);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.difs .ck svg{width:14px;height:14px}
+.difs b{display:block;color:var(--titulo);font-weight:600}
+.difs span{font-size:14px;color:var(--apoio)}
+.selo-metodo{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:500;color:var(--titulo)}
+.selo-metodo em{font-style:normal;color:var(--roxo);font-weight:600}
+
+/* Faixa de marcas */
+.faixa{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);overflow:hidden;padding:22px 0;background:#fff}
+.faixa-trilho{display:flex;width:max-content;animation:rola 50s linear infinite}
+.faixa-grupo{display:flex;align-items:center;gap:64px;padding-right:64px}
+.faixa-grupo span{font-size:18px;font-weight:600;color:var(--apoio);letter-spacing:-0.02em;white-space:nowrap}
+.faixa-grupo img{height:30px;width:auto;filter:grayscale(1);opacity:.75}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* Vídeos */
+.vid{position:relative;aspect-ratio:9/16;border-radius:var(--r-video);overflow:hidden;background:var(--cinza);cursor:pointer;-webkit-user-select:none;user-select:none}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;background:#000}
+.vid.falta{cursor:default}
+.vid.falta video{display:none}
+.vid .play{position:absolute;right:12px;bottom:12px;z-index:2;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;pointer-events:none}
+.vid .play svg{width:14px;height:14px;margin-left:2px;color:var(--titulo)}
+.vid.falta .play{display:none}
+.res{position:absolute;left:12px;top:12px;z-index:2;font-size:12px;font-weight:600;color:#fff;background:var(--roxo);padding:5px 12px;border-radius:999px}
+
+/* Destaques */
+.dest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:980px}
+.dest{display:flex;flex-direction:column}
+.dest .rotulo{height:30px;display:flex;align-items:center}
+.dest.forte .vid{outline:2px solid var(--roxo);outline-offset:4px}
+.dest.forte{order:2}
+.dest:nth-child(2){order:1}
+.dest:nth-child(3){order:3}
+.dest h3,.vcard h3{font-size:15px;font-weight:600;letter-spacing:-0.02em;margin-top:16px;line-height:1.35}
+.meta{font-size:13px;color:var(--apoio);margin-top:2px}
+
+/* Nichos */
+.atalhos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.atalhos a{font-size:14px;font-weight:500;padding:8px 16px;border:1px solid var(--linha);border-radius:999px;color:var(--titulo);background:#fff}
+.atalhos a:hover,.atalhos a.ativo{border-color:var(--titulo)}
+.nicho{padding-top:48px;scroll-margin-top:calc(var(--menu) + 8px)}
+.nicho-cab{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--linha);margin-bottom:24px}
+.nicho-cab .nome{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px}
+.nicho-cab h3{font-size:24px}
+.nicho-cab .qtd{font-size:14px;color:var(--apoio)}
+.nicho-cab .tag{align-self:center}
+.setas{display:flex;gap:8px;flex:none}
+.seta{width:42px;height:42px;border-radius:50%;border:1px solid var(--linha);background:#fff;display:flex;align-items:center;justify-content:center}
+.seta svg{width:16px;height:16px}
+.seta:hover:not(:disabled){border-color:var(--titulo)}
+.seta:disabled{opacity:.35;cursor:default}
+.trilho{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*18px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.trilho::-webkit-scrollbar{display:none}
+.trilho.arrastando{scroll-snap-type:none;cursor:grabbing}
+.trilho.arrastando .vid{cursor:grabbing}
+.vcard{scroll-snap-align:start}
+
+/* Depoimentos */
+.elogios{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.elogio{background:#fff;border:1px solid var(--linha);border-radius:var(--r-card);padding:28px;display:flex;flex-direction:column;gap:20px;min-height:230px}
+.elogio blockquote{font-size:15px;color:var(--texto);line-height:1.6;flex:1}
+.elogio .quem b{display:block;color:var(--titulo);font-weight:600}
+.elogio .quem span{font-size:13px;color:var(--apoio)}
+.elogio.vazio{border:1.5px dashed #c9c9c2;background:transparent;align-items:center;justify-content:center;text-align:center;color:var(--apoio)}
+.elogio.vazio svg{width:28px;height:28px;color:#8a8a84}
+.marcas-titulo{font-size:14px;font-weight:600;color:var(--titulo);margin:48px 0 14px}
+.pilulas{display:flex;flex-wrap:wrap;gap:10px}
+.pilulas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:500;color:var(--titulo)}
+
+/* Contato */
+.contato{text-align:center}
+.contato .wrap{max-width:980px}
+.contato h2{margin:16px auto 14px;max-width:640px}
+.contato .sub{color:var(--apoio);max-width:520px;margin:0 auto 32px}
+.contato .botoes{justify-content:center}
+.orcamento{max-width:640px;margin:48px auto 0;text-align:left;border:1px solid var(--linha);border-radius:var(--r-card);padding:28px}
+.orcamento h3{font-size:18px;margin-bottom:4px}
+.orcamento .sub2{font-size:14px;color:var(--apoio);margin-bottom:20px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campos label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--titulo)}
+.campos label.cheio{grid-column:1/-1}
+.campos input{font:inherit;font-size:15px;padding:12px 16px;border:1px solid var(--linha);border-radius:14px;background:var(--cinza);color:var(--titulo);width:100%}
+.campos input:focus{outline:2px solid var(--roxo);outline-offset:1px;background:#fff}
+.gotcha{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.orcamento .btn{margin-top:18px;width:100%}
+.form-ok{font-size:18px;font-weight:600;color:var(--titulo);text-align:center;padding:24px 0}
+.form-erro{margin-top:16px;font-size:14px;color:var(--texto);text-align:center}
+.form-erro .btn{margin-top:10px;width:auto}
+.duvidas{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px;text-align:left}
+.duvidas div{border-top:1px solid var(--linha);padding-top:18px}
+.duvidas h3{font-size:15px;letter-spacing:-0.02em;margin-bottom:6px}
+.duvidas p{font-size:14px;color:var(--apoio)}
+.rodape{border-top:1px solid var(--linha);padding:32px 0 96px;font-size:14px;color:var(--apoio)}
+.rodape .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rodape b{color:var(--titulo);font-weight:600}
+
+/* WhatsApp fixo */
+.zap-fixo{position:fixed;right:18px;bottom:18px;z-index:60;width:52px;height:52px;border-radius:50%;background:var(--titulo);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.zap-fixo svg{width:24px;height:24px}
+
+/* Player */
+.player{position:fixed;inset:0;z-index:100;background:rgba(20,20,20,.88);display:flex;align-items:center;justify-content:center;padding:24px}
+.player[hidden]{display:none}
+.player video{max-height:88vh;max-width:min(92vw,520px);aspect-ratio:9/16;border-radius:var(--r-video);background:#000}
+.fecha{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--titulo);display:flex;align-items:center;justify-content:center}
+.fecha svg{width:18px;height:18px}
+
+:focus-visible{outline:2px solid var(--roxo);outline-offset:2px}
+
+/* Tablet */
+@media (max-width:980px){
+  .links{display:none}
+  .abre-menu{display:inline-flex}
+  .links.aberto{display:flex;position:absolute;top:var(--menu);left:0;right:0;background:#fff;border-bottom:1px solid var(--linha);flex-direction:column;align-items:flex-start;gap:0;padding:8px 32px 16px}
+  .links.aberto a{padding:10px 0;font-size:15px;width:100%}
+  .capa-grid,.sobre-grid{gap:44px}
+  .trilho{grid-auto-columns:calc((100% - 18px)/2)}
+  .elogios{grid-template-columns:1fr}
+  .elogio{min-height:0}
+  .duvidas{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .capa-grid,.sobre-grid{grid-template-columns:1fr}
+  .capa-foto-box{justify-self:center}
+  .selo{left:12px;bottom:12px;width:120px;height:120px}
+}
+/* Celular */
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .links.aberto{padding:8px 16px 16px}
+  section{padding:64px 0}
+  .capa{padding:40px 0 64px}
+  .menu .btn{display:none}
+  .provas div{padding:0 14px}
+  .provas b{font-size:21px}
+  .provas span{font-size:12px}
+  .capa .frase{font-size:16px}
+  .botoes .btn{flex:1 1 100%}
+  .dest-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -16px;padding:4px 16px 8px;scrollbar-width:none}
+  .dest-grid::-webkit-scrollbar{display:none}
+  .dest{flex:0 0 76%;scroll-snap-align:center}
+  .dest.forte,.dest:nth-child(2),.dest:nth-child(3){order:0}
+  .trilho{grid-auto-columns:80%;gap:14px}
+  .nicho-cab h3{font-size:21px}
+  .seta{width:38px;height:38px}
+  .duvidas{grid-template-columns:1fr;gap:20px;margin-top:48px}
+  .campos{grid-template-columns:1fr}
+  .orcamento{padding:22px}
+  .zap-fixo{width:48px;height:48px;right:14px;bottom:14px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .faixa-trilho{width:auto;justify-content:center;flex-wrap:wrap}
+  .faixa-grupo{flex-wrap:wrap;justify-content:center;gap:20px 48px;padding:0 16px}
+  .faixa-grupo[aria-hidden]{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- MENU -->
+<header class="menu">
+  <div class="wrap">
+    <a href="#capa" class="logo" id="logo"></a>
+    <nav class="links" id="links">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#destaques">Destaques</a>
+      <a href="#nichos">Nichos</a>
+      <a href="#marcas">O que as marcas falam</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="menu-dir">
+      <a href="#contato" class="btn btn-p">Falar comigo</a>
+      <button class="abre-menu" id="abreMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 1. CAPA -->
+  <section class="capa" id="capa">
+    <div class="wrap capa-grid">
+      <div>
+        <span class="tag">✦ UGC creator · Brilho da Rafa Chagas</span>
+        <h1 id="capaNome"></h1>
+        <p class="nichos-linha" id="capaNichos"></p>
+        <p class="frase" id="capaFrase"></p>
+        <div class="provas" id="provas"></div>
+        <div class="botoes">
+          <a href="#destaques" class="btn btn-p">Ver meus melhores vídeos</a>
+          <a href="#contato" class="btn btn-s">Falar comigo</a>
+        </div>
+      </div>
+      <div class="capa-foto-box">
+        <div class="foto" id="fotoCapa"></div>
+        <div class="selo" aria-label="Brilho · aluna Rafa Chagas">
+          <svg class="giro" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="circulo" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+            <text><textPath href="#circulo" textLength="280" lengthAdjust="spacing">BRILHO · ALUNA RAFA CHAGAS ·</textPath></text>
+          </svg>
+          <span class="centro" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SOBRE MIM -->
+  <section class="alt" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="foto" id="fotoSobre"></div>
+      <div class="sobre-txt">
+        <span class="tag">Sobre mim</span>
+        <h2 id="sobreTitulo"></h2>
+        <div id="sobreTexto"></div>
+        <ul class="difs" id="difs"></ul>
+        <span class="selo-metodo">✦ Formada no <em>Método Profissão do Futuro</em> · aluna da Rafa Chagas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faixa das marcas (não é seção) -->
+  <div class="faixa" aria-label="Marcas que já atendi"><div class="faixa-trilho" id="faixa"></div></div>
+
+  <!-- 3. DESTAQUES -->
+  <section id="destaques">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Destaques</span>
+        <h2>Meus melhores vídeos</h2>
+      </div>
+      <div class="dest-grid" id="destGrid"></div>
+    </div>
+  </section>
+
+  <!-- 4. CONTEÚDO POR NICHOS -->
+  <section class="alt" id="nichos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Nichos</span>
+        <h2>Ache o vídeo do seu nicho</h2>
+      </div>
+      <nav class="atalhos" id="atalhos" aria-label="Nichos"></nav>
+      <div id="listaNichos"></div>
+    </div>
+  </section>
+
+  <!-- 5. O QUE AS MARCAS FALAM -->
+  <section id="marcas">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">O que as marcas falam</span>
+        <h2>Quem já gravou comigo</h2>
+      </div>
+      <div class="elogios" id="elogios"></div>
+      <p class="marcas-titulo">Marcas que já atendi</p>
+      <div class="pilulas" id="pilulas"></div>
+    </div>
+  </section>
+
+  <!-- 6. CONTATO -->
+  <section class="alt contato" id="contato">
+    <div class="wrap">
+      <span class="tag">Contato</span>
+      <h2>Bora fazer o vídeo da sua marca?</h2>
+      <p class="sub">Me conta o produto e o prazo. Eu respondo rápido e já te mando a ideia do roteiro.</p>
+      <div class="botoes">
+        <a class="btn btn-p" id="btnContato" target="_blank" rel="noopener"></a>
+        <a class="btn btn-s" id="btnInsta" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+      </div>
+      <div id="formBox"></div>
+      <div class="duvidas" id="duvidas"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap"><span><b id="rodNome"></b></span><span>UGC creator · aluna da Rafa Chagas</span></div>
+</footer>
+
+<a class="zap-fixo" id="zapFixo" target="_blank" rel="noopener" aria-label="Falar comigo"></a>
+
+<!-- Player grande -->
+<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Vídeo">
+  <button class="fecha" id="fecha" aria-label="Fechar vídeo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <video id="playerVideo" controls playsinline></video>
+</div>
+
+<script>
+/* ============================================================
+   MONTAGEM DA PÁGINA — não precisa mexer aqui.
+   Os seus dados ficam no objeto DADOS, lá no fim do arquivo.
+   ============================================================ */
+
+var ICO = {
+  foto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>',
+  video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg>',
+  texto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 6h14M5 10h14M5 14h9M5 18h6"/></svg>',
+  aspas:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 7H6.5A2.5 2.5 0 0 0 4 9.5V13h4v4h2zm10 0h-3.5A2.5 2.5 0 0 0 14 9.5V13h4v4h2z" opacity=".7"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  esq:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+  dir:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+  zap:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>',
+  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>'
+};
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function slug(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+function el(id){return document.getElementById(id);}
+function lacuna(tipo,dica){return '<div class="lacuna">'+ICO[tipo]+'<span class="dica">'+esc(dica)+'</span></div>';}
+function linkExterno(p){return /^https?:\/\//i.test(p)||/instagram\.com|tiktok\.com|drive\.google|youtu/i.test(p);}
+var faltando = []; // lista do que falta, mostrada no console
+
+/* Contato: WhatsApp com mensagem pronta (ou e-mail, se não tiver WhatsApp) */
+function primeiroNome(){return String(DADOS.nome||'').split(' ')[0];}
+function msgPronta(){return 'Oi, '+primeiroNome()+'! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.';}
+function linkContato(){
+  var n = String(DADOS.whatsapp||'').replace(/\D/g,'');
+  if(n){ if(n.length<=11) n='55'+n; return 'https://wa.me/'+n+'?text='+encodeURIComponent(msgPronta()); }
+  if(DADOS.email) return 'mailto:'+DADOS.email+'?subject='+encodeURIComponent('Vídeos UGC pra minha marca')+'&body='+encodeURIComponent(msgPronta());
+  return '#contato';
+}
+function temZap(){return !!String(DADOS.whatsapp||'').replace(/\D/g,'');}
+
+/* Foto: mostra a imagem; se o arquivo não existir, mostra a lacuna listrada */
+function foto(alvo,caminho,dica,alt){
+  alvo.innerHTML = lacuna('foto',dica);
+  if(!caminho){faltando.push('foto: '+dica);return;}
+  var img = new Image();
+  img.alt = alt||'';
+  img.onload = function(){alvo.innerHTML='';alvo.appendChild(img);};
+  img.onerror = function(){faltando.push('foto não encontrada: '+caminho);};
+  img.src = caminho;
+}
+
+/* Vídeo: tag video com caminho relativo, #t=0.1 e preload=metadata (mostra imagem antes de tocar) */
+function videoHTML(v,opc){
+  opc = opc||{};
+  var cam = String(v.video||'').trim();
+  var dica = opc.dica||'Coloque aqui o vídeo .mp4 vertical (9:16)';
+  var extra = v.res ? '<span class="res">'+esc(v.res)+'</span>' : '';
+  if(!cam || linkExterno(cam)){
+    if(cam) faltando.push('link não toca na tag video, falta o .mp4 de: '+(v.titulo||cam));
+    else faltando.push('vídeo vazio: '+(v.titulo||opc.onde||''));
+    return '<div class="vid falta">'+lacuna('video',dica)+'</div>';
+  }
+  var poster = v.capa ? ' poster="'+esc(v.capa)+'"' : '';
+  var auto = opc.auto ? ' autoplay' : '';
+  return '<div class="vid" data-src="'+esc(cam)+'" data-titulo="'+esc(v.titulo||cam.split('/').pop())+'"'+(opc.auto?' data-auto="1"':'')+'>'+
+    lacuna('video',dica)+
+    '<video src="'+esc(cam)+'#t=0.1" muted loop playsinline preload="metadata" draggable="false"'+auto+poster+'></video>'+
+    extra+'<span class="play">'+ICO.play+'</span></div>';
+}
+
+/* Quando o arquivo não existe, o vídeo some e a lacuna listrada aparece */
+function vigiarVideos(raiz){
+  raiz.querySelectorAll('.vid video').forEach(function(vd){
+    var box = vd.parentNode;
+    function falhou(){ if(!box.classList.contains('falta')){ box.classList.add('falta'); faltando.push('vídeo não encontrado: '+box.dataset.src); atualizarNichos(); } }
+    vd.addEventListener('error',falhou);
+    if(vd.error || vd.networkState===3) falhou();
+  });
+}
+
+function montar(){
+  var D = DADOS;
+  el('logo').innerHTML = esc(D.nome)+'<i>.</i>';
+  el('rodNome').textContent = D.nome;
+
+  /* CAPA */
+  el('capaNome').textContent = D.nome;
+  el('capaNichos').textContent = 'UGC creator de '+D.nichosResumo;
+  el('capaFrase').textContent = D.frase;
+  el('provas').innerHTML = D.provas.map(function(p){return '<div><b>'+esc(p.numero)+'</b><span>'+esc(p.texto)+'</span></div>';}).join('');
+  foto(el('fotoCapa'),D.fotoCapa,'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível','Foto de '+D.nome);
+
+  /* SOBRE */
+  el('sobreTitulo').textContent = 'Prazer, eu sou a '+primeiroNome()+'.';
+  foto(el('fotoSobre'),D.fotoSobre,'Foto sua no dia a dia: gravando, usando produto, em casa. Luz natural','Foto de '+D.nome+' no dia a dia');
+  var t = (D.sobreTexto||[]).filter(function(x){return String(x).trim();});
+  el('sobreTexto').innerHTML = t.length ? t.map(function(p){return '<p>'+esc(p)+'</p>';}).join('')
+    : '<div class="lacuna-txt">'+lacuna('texto','Escreva em 1ª pessoa: quem você é, que mora em '+(D.cidade||'sua cidade')+', sua rotina e por que as marcas do seu nicho combinam com você')+'</div>';
+  if(!t.length) faltando.push('texto do Sobre mim (DADOS.sobreTexto)');
+  el('difs').innerHTML = D.diferenciais.map(function(d){return '<li><span class="ck">'+ICO.check+'</span><div><b>'+esc(d.titulo)+'</b><span>'+esc(d.texto)+'</span></div></li>';}).join('');
+
+  /* FAIXA DE MARCAS */
+  var item = D.marcas.map(function(m){return m.logo ? '<img src="'+esc(m.logo)+'" alt="'+esc(m.nome)+'">' : '<span>'+esc(m.nome)+'</span>';}).join('');
+  var grupo = item; while(grupo.split('<').length < 12 && D.marcas.length) grupo += item; // repete pra encher a faixa
+  el('faixa').innerHTML = '<div class="faixa-grupo">'+grupo+'</div><div class="faixa-grupo" aria-hidden="true">'+grupo+'</div>';
+  el('faixa').querySelectorAll('img').forEach(function(img){img.onerror=function(){var s=document.createElement('span');s.textContent=img.alt;img.replaceWith(s);};});
+
+  /* DESTAQUES */
+  el('destGrid').innerHTML = D.destaques.slice(0,3).map(function(v,i){
+    var meta = [v.nicho,v.formato].filter(Boolean).join(' · ');
+    return '<article class="dest'+(i===0?' forte':'')+'">'+
+      '<div class="rotulo">'+(i===0?'<span class="tag">✦ o mais forte</span>':'')+'</div>'+
+      videoHTML(v,{auto:i===0,dica:i===0?'Seu vídeo mais forte (o que mais vendeu ou mais performou). Os melhores na frente, não os mais recentes':'Os melhores na frente, não os mais recentes',onde:'destaque '+(i+1)})+
+      '<h3>'+(v.titulo?esc(v.titulo):'<span class="dica-inline">✎ título curto do vídeo</span>')+'</h3>'+
+      '<p class="meta">'+(meta?esc(meta):'<span class="dica-inline">nicho · formato (ADS, review, unboxing, tutorial, nativo)</span>')+'</p>'+
+    '</article>';
+  }).join('');
+  vigiarVideos(el('destGrid'));
+
+  /* NICHOS */
+  el('atalhos').innerHTML = D.nichos.map(function(n){return '<a href="#nicho-'+slug(n.nome)+'" data-n="'+slug(n.nome)+'">'+esc(n.nome)+'</a>';}).join('');
+  el('listaNichos').innerHTML = D.nichos.map(function(n){
+    var s = slug(n.nome);
+    var vids = (n.videos||[]).slice();
+    while(vids.length<3) vids.push({titulo:'',formato:'',video:''}); // mostra os espaços que faltam
+    return '<div class="nicho" id="nicho-'+s+'" data-nicho="'+s+'">'+
+      '<div class="nicho-cab"><div class="nome"><h3>'+esc(n.nome)+'</h3><span class="qtd"></span><span class="tag minimo" hidden>mínimo 3 vídeos: com menos, tire o nicho</span></div>'+
+      '<div class="setas"><button class="seta ant" aria-label="Vídeos anteriores de '+esc(n.nome)+'">'+ICO.esq+'</button><button class="seta prox" aria-label="Próximos vídeos de '+esc(n.nome)+'">'+ICO.dir+'</button></div></div>'+
+      '<div class="trilho">'+vids.map(function(v){
+        return '<div class="vcard">'+videoHTML(v,{dica:'Vídeo de '+n.nome+' em .mp4. Salve em midia/nichos/'+s+'/',onde:n.nome})+
+          (v.titulo||v.formato ? '<h3>'+esc(v.titulo)+'</h3><p class="meta">'+esc(v.formato)+'</p>' : '')+'</div>';
+      }).join('')+'</div></div>';
+  }).join('');
+  vigiarVideos(el('listaNichos'));
+  atualizarNichos();
+  el('listaNichos').querySelectorAll('.trilho').forEach(carrossel);
+
+  /* O QUE AS MARCAS FALAM — nunca inventar depoimento */
+  el('elogios').innerHTML = D.elogios.slice(0,3).map(function(e){
+    if(!String(e.texto||'').trim()){ faltando.push('depoimento de marca'); return '<div class="elogio vazio">'+ICO.aspas+'<span class="dica">cole aqui a frase ou o print real da marca</span></div>'; }
+    return '<figure class="elogio"><blockquote>“'+esc(e.texto)+'”</blockquote><figcaption class="quem"><b>'+esc(e.marca)+'</b><span>'+esc(e.detalhe)+'</span></figcaption></figure>';
+  }).join('');
+  el('pilulas').innerHTML = D.marcas.map(function(m){return '<span>'+esc(m.nome)+'</span>';}).join('');
+
+  /* CONTATO */
+  var bc = el('btnContato');
+  bc.href = linkContato();
+  bc.innerHTML = temZap() ? ICO.zap+' Chamar no WhatsApp' : ICO.mail+' Mandar e-mail';
+  var zf = el('zapFixo'); zf.href = linkContato(); zf.innerHTML = temZap()?ICO.zap:ICO.mail;
+  if(D.instagram){ el('btnInsta').href = 'https://instagram.com/'+String(D.instagram).replace('@',''); } else { el('btnInsta').remove(); }
+  montarFormulario();
+  el('duvidas').innerHTML = D.duvidas.map(function(d){
+    return '<div><h3>'+esc(d.pergunta)+'</h3>'+(String(d.resposta||'').trim()?'<p>'+esc(d.resposta)+'</p>':'<p class="dica-inline">✎ '+esc(d.dica||'escreva a sua resposta')+'</p>')+'</div>';
+  }).join('');
+
+  ligarVideos();
+  ligarMenu();
+  abrirNichoDoLink();
+  carregarUmami();
+
+  setTimeout(function(){ if(faltando.length) console.info('Portfólio: ainda falta preencher →\n- '+faltando.join('\n- ')); },1500);
+}
+
+/* Conta os vídeos de cada nicho e mostra o aviso se tiver menos de 3 */
+function atualizarNichos(){
+  document.querySelectorAll('.nicho').forEach(function(b){
+    var ok = b.querySelectorAll('.vid:not(.falta)').length;
+    b.querySelector('.qtd').textContent = ok+(ok===1?' vídeo':' vídeos');
+    b.querySelector('.minimo').hidden = ok>=3;
+  });
+}
+
+/* Carrossel: setas + arrastar com o mouse (no celular, desliza com o dedo) */
+function carrossel(tr){
+  var bloco = tr.closest('.nicho'), ant = bloco.querySelector('.ant'), prox = bloco.querySelector('.prox');
+  function passo(){var c=tr.querySelector('.vcard');return c?(c.offsetWidth+parseFloat(getComputedStyle(tr).columnGap||0)):tr.clientWidth;}
+  function pagina(){return Math.max(passo(),Math.floor(tr.clientWidth/passo())*passo());}
+  function estado(){ant.disabled = tr.scrollLeft<=2; prox.disabled = tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2;}
+  ant.onclick = function(){tr.scrollBy({left:-pagina(),behavior:suave()});};
+  prox.onclick = function(){tr.scrollBy({left:pagina(),behavior:suave()});};
+  tr.addEventListener('scroll',estado,{passive:true});
+  window.addEventListener('resize',estado);
+  estado();
+  var x0=0,l0=0,arrastando=false;
+  tr.addEventListener('pointerdown',function(e){
+    if(e.pointerType!=='mouse'||e.button!==0) return;
+    arrastando=true; tr.dataset.moveu=''; x0=e.clientX; l0=tr.scrollLeft; e.preventDefault();
+  });
+  window.addEventListener('pointermove',function(e){
+    if(!arrastando) return;
+    var dx=e.clientX-x0;
+    if(Math.abs(dx)>5){tr.dataset.moveu='1';tr.classList.add('arrastando');}
+    if(tr.dataset.moveu) tr.scrollLeft=l0-dx;
+  });
+  window.addEventListener('pointerup',function(){
+    if(!arrastando) return; arrastando=false;
+    if(tr.classList.contains('arrastando')){
+      var l=tr.scrollLeft; tr.classList.remove('arrastando'); tr.scrollLeft=l;
+      var p=passo(); tr.scrollTo({left:Math.round(l/p)*p,behavior:suave()});
+      setTimeout(function(){tr.dataset.moveu='';},60);
+    }
+  });
+}
+function suave(){return matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';}
+
+/* Vídeos: só o 1º destaque toca sozinho; os outros tocam ao passar o mouse (computador); clique abre o player */
+function ligarVideos(){
+  var temMouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  document.querySelectorAll('.vid[data-src]').forEach(function(box){
+    var v = box.querySelector('video');
+    if(box.dataset.auto){
+      v.muted = true;
+      if('IntersectionObserver' in window){
+        new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) v.play().catch(function(){}); else v.pause(); });},{threshold:.4}).observe(box);
+      }
+    } else if(temMouse){
+      box.addEventListener('mouseenter',function(){ if(!box.classList.contains('falta')){v.muted=true;v.play().catch(function(){});} });
+      box.addEventListener('mouseleave',function(){ v.pause(); });
+    }
+    box.addEventListener('click',function(){
+      var tr = box.closest('.trilho');
+      if(tr && tr.dataset.moveu) return;
+      if(box.classList.contains('falta')) return;
+      abrirPlayer(box.dataset.src, box.dataset.titulo);
+    });
+  });
+  el('fecha').onclick = fecharPlayer;
+  el('player').addEventListener('click',function(e){ if(e.target===this) fecharPlayer(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !el('player').hidden) fecharPlayer(); });
+}
+var ultimoFoco = null;
+function abrirPlayer(src,titulo){
+  var pv = el('playerVideo');
+  ultimoFoco = document.activeElement;
+  document.querySelectorAll('.vid video').forEach(function(v){ if(!v.parentNode.dataset.auto) v.pause(); });
+  pv.src = src; pv.muted = false; pv.currentTime = 0;
+  el('player').hidden = false;
+  document.body.style.overflow = 'hidden';
+  pv.play().catch(function(){});
+  el('fecha').focus();
+  /* Métrica: qual vídeo foi aberto (só se o Umami estiver carregado) */
+  try{ if(window.umami && typeof window.umami.track==='function'){ window.umami.track(slug('video-'+titulo).slice(0,50)); } }catch(e){}
+}
+function fecharPlayer(){
+  var pv = el('playerVideo');
+  pv.pause(); pv.removeAttribute('src'); pv.load();
+  el('player').hidden = true;
+  document.body.style.overflow = '';
+  if(ultimoFoco) ultimoFoco.focus();
+}
+
+/* Menu enxuto no celular */
+function ligarMenu(){
+  var b = el('abreMenu'), l = el('links');
+  b.onclick = function(){ var a = l.classList.toggle('aberto'); b.setAttribute('aria-expanded',a); };
+  l.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ l.classList.remove('aberto'); b.setAttribute('aria-expanded','false'); }); });
+}
+
+/* Link com ?c=nome-do-nicho já abre (rola) no nicho certo */
+function abrirNichoDoLink(){
+  var c = slug(new URLSearchParams(location.search).get('c'));
+  if(!c) return;
+  var alvo = document.querySelector('.nicho[data-nicho="'+c+'"]') || Array.prototype.find.call(document.querySelectorAll('.nicho'),function(n){return n.dataset.nicho.indexOf(c)===0;});
+  if(!alvo) return;
+  var a = document.querySelector('.atalhos a[data-n="'+alvo.dataset.nicho+'"]'); if(a) a.classList.add('ativo');
+  setTimeout(function(){
+    var topo = alvo.getBoundingClientRect().top + window.pageYOffset - 76; // 76 = altura do menu fixo + folga
+    window.scrollTo({top:topo,behavior:'instant'});
+  },300);
+}
+
+/* Formulário de orçamento (Formspree). Sem endereço em DADOS.formspree, ele não aparece. */
+function montarFormulario(){
+  var box = el('formBox');
+  if(!String(DADOS.formspree||'').trim()){ box.innerHTML=''; console.info('Portfólio: falta criar o formulário no Formspree e colar o endereço em DADOS.formspree'); return; }
+  box.innerHTML =
+    '<form class="orcamento" id="formOrc" novalidate>'+
+      '<h3>Pedir orçamento</h3><p class="sub2">Leva 30 segundos. Eu te respondo no WhatsApp.</p>'+
+      '<div class="campos">'+
+        '<label>Seu nome<input name="nome" required autocomplete="name"></label>'+
+        '<label>Empresa / marca<input name="empresa" required autocomplete="organization"></label>'+
+        '<label class="cheio">Produto que vai no vídeo<input name="produto" required></label>'+
+        '<label>Prazo<input name="prazo" required placeholder="ex.: até dia 20"></label>'+
+        '<label>WhatsApp<input name="whatsapp" type="tel" required autocomplete="tel" placeholder="(00) 00000-0000"></label>'+
+      '</div>'+
+      '<div class="gotcha" aria-hidden="true"><label>Não preencha<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'+
+      '<button class="btn btn-p" type="submit">Enviar pedido</button>'+
+      '<div class="form-erro" id="formErro" hidden>Não consegui enviar agora. Me chama direto:<br><a class="btn btn-p" target="_blank" rel="noopener" href="'+esc(linkContato())+'">'+ICO.zap+' Chamar no WhatsApp</a></div>'+
+    '</form>';
+  var f = el('formOrc');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){ f.reportValidity(); return; }
+    var btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando...';
+    fetch(DADOS.formspree,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(!r.ok) throw new Error('erro'); f.innerHTML = '<p class="form-ok">Recebi! Te chamo em breve.</p>'; })
+      .catch(function(){ btn.disabled=false; btn.textContent='Enviar pedido'; el('formErro').hidden=false; });
+  });
+}
+
+/* Métricas (Umami): só carrega se DADOS.umami tiver o seu ID */
+function carregarUmami(){
+  var id = String(DADOS.umami||'').trim();
+  if(!id) return;
+  var s = document.createElement('script');
+  s.src = 'https://cloud.umami.is/script.js';
+  s.defer = true;
+  s.setAttribute('data-website-id',id);
+  document.head.appendChild(s);
+}
+
+/* ============================================================
+   SEUS DADOS — mexa só aqui pra trocar tudo na página.
+   Texto vazio ("") vira um espaço listrado com dica na página.
+   ============================================================ */
+var DADOS = {
+  // Seu nome, do jeito que aparece na capa, no menu e no rodapé
+  nome: "Bruna Mafra",
+  // Seu @ do Instagram
+  instagram: "@bybrunamafra",
+  // WhatsApp com DDD (pode ter espaço, traço e parênteses). Vazio = o botão vira e-mail
+  whatsapp: "(19) 99817-5350",
+  // E-mail de contato (usado se não tiver WhatsApp)
+  email: "ugcbrunamafra@gmail.com",
+  // Endereço do site depois de publicado (lembre de trocar também o MEU-LINK lá no topo, nas tags og:)
+  site: "",
+  // Endereço do formulário do Formspree, ex.: "https://formspree.io/f/abcdwxyz". Vazio = o formulário não aparece
+  formspree: "",
+  // ID do site no Umami (métricas), ex.: "1a2b3c4d-....". Vazio = sem métricas
+  umami: "",
+  // Sua cidade (aparece na dica do Sobre mim)
+  cidade: "Americana",
+  // Linha da capa: "UGC creator de ..."
+  nichosResumo: "beleza, skincare, maquiagem, cabelo e moda",
+  // Frase curta do que você faz pela marca
+  frase: "Conteúdos autênticos que geram desejo, conexão e intenção de compra.",
+  // Os 3 números da capa
+  provas: [
+    { numero: "400",    texto: "vídeos gravados" },
+    { numero: "150",    texto: "marcas atendidas" },
+    { numero: "7 dias", texto: "prazo de entrega" }
+  ],
+  // Fotos (coloque os arquivos na pasta midia com estes nomes)
+  fotoCapa: "midia/capa.jpg",
+  fotoSobre: "midia/sobre.jpg",
+  // Texto do Sobre mim, em 1ª pessoa. Cada item é um parágrafo. Vazio = espaço listrado com dica
+  sobreTexto: [
+    ""
+  ],
+  // Os 3 diferenciais (check preto no Sobre mim)
+  diferenciais: [
+    { titulo: "Estudo a dor do cliente da marca", texto: "Antes de gravar, entendo quem compra e o que trava a compra." },
+    { titulo: "Roteiro meu, aprovado antes de gravar", texto: "A marca aprova o roteiro e não tem surpresa na entrega." },
+    { titulo: "Edição pronta pra anúncio", texto: "Gancho forte nos primeiros segundos e som tratado." }
+  ],
+  // Seus 3 MELHORES vídeos (não os mais recentes). O 1º é o mais forte: fica com contorno roxo e toca sozinho.
+  // formato: ADS, review, unboxing, tutorial ou nativo · res: resultado real (ex.: "116 vendas"), ou "" se não tiver
+  // capa: imagem opcional que aparece antes do vídeo tocar (ex.: "midia/destaques/1.jpg")
+  destaques: [
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/1.mp4", capa: "", res: "" },
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/2.mp4", capa: "", res: "" },
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/3.mp4", capa: "", res: "" }
+  ],
+  // Nichos: cada um com nome e lista de vídeos (mínimo 3; com menos, tire o nicho).
+  // Pra mais vídeos, copie uma linha e troque o número do arquivo. Link do link: ?c=nome-do-nicho (ex.: ?c=casa-e-decoracao)
+  nichos: [
+    { nome: "Beleza", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/beleza/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/beleza/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/beleza/3.mp4" } ] },
+    { nome: "Skincare", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/skincare/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/skincare/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/skincare/3.mp4" } ] },
+    { nome: "Maquiagem", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/maquiagem/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/maquiagem/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/maquiagem/3.mp4" } ] },
+    { nome: "Cabelo", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/cabelo/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/cabelo/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/cabelo/3.mp4" } ] },
+    { nome: "Moda", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/moda/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/moda/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/moda/3.mp4" } ] },
+    { nome: "Casa e decoração", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/3.mp4" } ] },
+    { nome: "Fitness", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/fitness/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/fitness/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/fitness/3.mp4" } ] },
+    { nome: "Tech", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/tech/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/tech/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/tech/3.mp4" } ] },
+    { nome: "Pet", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/pet/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/pet/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/pet/3.mp4" } ] },
+    { nome: "Viagem", videos: [
+      { titulo: "", formato: "", video: "midia/nichos/viagem/1.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/viagem/2.mp4" },
+      { titulo: "", formato: "", video: "midia/nichos/viagem/3.mp4" } ] }
+  ],
+  // Depoimentos REAIS de marcas (nunca inventar). texto vazio = espaço tracejado com dica
+  elogios: [
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" }
+  ],
+  // Marcas que você já atendeu. logo: arquivo em midia/logos (opcional). Sem logo, aparece o nome em texto
+  marcas: [
+    { nome: "L'Oréal",  logo: "" },
+    { nome: "Rituária", logo: "" },
+    { nome: "Prohall",  logo: "" },
+    { nome: "Eudora",   logo: "" }
+  ],
+  // As 4 dúvidas do contato. resposta vazia = dica pra você escrever
+  duvidas: [
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "", dica: "ex.: orgânico no seu perfil, anúncios pagos, site e e-commerce" },
+    { pergunta: "Por quanto tempo?",           resposta: "", dica: "ex.: licença de uso de 3, 6 ou 12 meses" },
+    { pergunta: "Tem exclusividade?",          resposta: "", dica: "ex.: sim, por X meses no mesmo segmento, com valor à parte" },
+    { pergunta: "Qual o prazo?",               resposta: "", dica: "ex.: entrega em até 7 dias depois de receber o produto" }
+  ]
+};
+
+montar();
+</script>
+</body>
+</html>

@@ -6,12 +6,12 @@
 <title>Bruna Mafra · portfólio UGC</title>
 <meta name="description" content="Bruna Mafra, UGC creator de beleza, skincare, moda e mais. Conteúdos autênticos que geram desejo, conexão e intenção de compra.">
 
-<!-- Prévia do link no WhatsApp. Depois de publicar, troque MEU-LINK pelo endereço do site (ex.: brunamafra.vercel.app) -->
+<!-- Prévia do link no WhatsApp: se o endereço do site mudar, troque aqui também -->
 <meta property="og:title" content="Bruna Mafra · portfólio UGC">
 <meta property="og:description" content="Conteúdos autênticos que geram desejo, conexão e intenção de compra.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://MEU-LINK/">
-<meta property="og:image" content="https://MEU-LINK/midia/capa.jpg">
+<meta property="og:url" content="https://bybrunamafra.github.io/portfolio/">
+<meta property="og:image" content="https://bybrunamafra.github.io/portfolio/midia/capa.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,9 +19,10 @@
 
 <style>
 :root{
-  --branco:#FFFFFF; --cinza:#F6F6F4; --linha:#E2E2DD;
-  --titulo:#141414; --texto:#2B2B2B; --apoio:#6B6B66;
-  --roxo:#6B3BF8; --lavanda:#F0EBFF;
+  /* Cores da marca: terracota #9e482c, azul acinzentado #a0b0be, creme #f8f3ed */
+  --branco:#FFFFFF; --cinza:#F8F3ED; --linha:#E6DDD3;
+  --titulo:#141414; --texto:#2B2B2B; --apoio:#6B6660;
+  --roxo:#9E482C; --lavanda:#F3E4DB; --azul:#A0B0BE;
   --r-foto:24px; --r-video:16px; --r-card:20px;
   --menu:68px;
 }
@@ -38,6 +39,7 @@ h2{font-size:clamp(28px,3.4vw,44px)}
 section{padding:96px 0;scroll-margin-top:var(--menu)}
 .alt{background:var(--cinza)}
 .tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--roxo);background:var(--lavanda);padding:6px 14px;border-radius:999px;letter-spacing:0;line-height:1.4}
+.tag[hidden]{display:none}
 .cab{margin-bottom:40px}
 .cab .tag{margin-bottom:16px}
 .cab p{color:var(--apoio);margin-top:12px;max-width:560px}
@@ -53,9 +55,9 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
 
 /* Lacunas (espaço listrado enquanto falta o arquivo/texto) */
 .lacuna{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;
-  background:repeating-linear-gradient(135deg,#F1F1EE 0 12px,#E8E8E3 12px 24px);color:var(--apoio)}
-.lacuna svg{width:30px;height:30px;color:#8a8a84}
-.dica{display:inline-block;font-size:13px;line-height:1.45;color:#45453f;background:#fff;border:1px solid var(--linha);padding:7px 12px;border-radius:12px;max-width:260px}
+  background:repeating-linear-gradient(135deg,#F4EEE6 0 12px,#EAE2D8 12px 24px);color:var(--apoio)}
+.lacuna svg{width:30px;height:30px;color:#8C847B}
+.dica{display:inline-block;font-size:13px;line-height:1.45;color:#3F3A35;background:#fff;border:1px solid var(--linha);padding:7px 12px;border-radius:12px;max-width:260px}
 .lacuna-txt{position:relative;border-radius:16px;min-height:120px;margin:4px 0 20px}
 .dica-inline{font-size:13px;color:var(--apoio);font-style:italic}
 
@@ -110,11 +112,11 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
 .selo-metodo em{font-style:normal;color:var(--roxo);font-weight:600}
 
 /* Faixa de marcas */
-.faixa{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);overflow:hidden;padding:22px 0;background:#fff}
+.faixa{overflow:hidden;padding:22px 0;background:var(--azul)}
 .faixa-trilho{display:flex;width:max-content;animation:rola 50s linear infinite}
 .faixa-grupo{display:flex;align-items:center;gap:64px;padding-right:64px}
-.faixa-grupo span{font-size:18px;font-weight:600;color:var(--apoio);letter-spacing:-0.02em;white-space:nowrap}
-.faixa-grupo img{height:30px;width:auto;filter:grayscale(1);opacity:.75}
+.faixa-grupo span{font-size:18px;font-weight:600;color:var(--titulo);letter-spacing:-0.02em;white-space:nowrap}
+.faixa-grupo img{height:30px;width:auto;filter:grayscale(1) brightness(.2)}
 @keyframes rola{to{transform:translateX(-50%)}}
 
 /* Vídeos */
@@ -165,8 +167,8 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
 .elogio blockquote{font-size:15px;color:var(--texto);line-height:1.6;flex:1}
 .elogio .quem b{display:block;color:var(--titulo);font-weight:600}
 .elogio .quem span{font-size:13px;color:var(--apoio)}
-.elogio.vazio{border:1.5px dashed #c9c9c2;background:transparent;align-items:center;justify-content:center;text-align:center;color:var(--apoio)}
-.elogio.vazio svg{width:28px;height:28px;color:#8a8a84}
+.elogio.vazio{border:1.5px dashed #CFC3B6;background:transparent;align-items:center;justify-content:center;text-align:center;color:var(--apoio)}
+.elogio.vazio svg{width:28px;height:28px;color:#8C847B}
 .marcas-titulo{font-size:14px;font-weight:600;color:var(--titulo);margin:48px 0 14px}
 .pilulas{display:flex;flex-wrap:wrap;gap:10px}
 .pilulas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:500;color:var(--titulo)}
@@ -206,6 +208,13 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
 .player{position:fixed;inset:0;z-index:100;background:rgba(20,20,20,.88);display:flex;align-items:center;justify-content:center;padding:24px}
 .player[hidden]{display:none}
 .player video{max-height:88vh;max-width:min(92vw,520px);aspect-ratio:9/16;border-radius:var(--r-video);background:#000}
+.player video[hidden]{display:none}
+.player iframe{width:min(92vw,calc(88vh * 9 / 16));aspect-ratio:9/16;border:0;border-radius:var(--r-video);background:#000}
+.vid img.thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1;pointer-events:none;background:transparent;transition:opacity .3s}
+.vid.tocando{cursor:default}
+.vid.tocando iframe{pointer-events:auto;z-index:3}
+.vid.tocando .play,.vid.tocando .res{display:none}
 .fecha{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--titulo);display:flex;align-items:center;justify-content:center}
 .fecha svg{width:18px;height:18px}
 
@@ -288,7 +297,7 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
   <section class="capa" id="capa">
     <div class="wrap capa-grid">
       <div>
-        <span class="tag">✦ UGC creator · Brilho da Rafa Chagas</span>
+        <span class="tag">✦ UGC creator</span>
         <h1 id="capaNome"></h1>
         <p class="nichos-linha" id="capaNichos"></p>
         <p class="frase" id="capaFrase"></p>
@@ -300,13 +309,6 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
       </div>
       <div class="capa-foto-box">
         <div class="foto" id="fotoCapa"></div>
-        <div class="selo" aria-label="Brilho · aluna Rafa Chagas">
-          <svg class="giro" viewBox="0 0 120 120" aria-hidden="true">
-            <defs><path id="circulo" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
-            <text><textPath href="#circulo" textLength="280" lengthAdjust="spacing">BRILHO · ALUNA RAFA CHAGAS ·</textPath></text>
-          </svg>
-          <span class="centro" aria-hidden="true">✦</span>
-        </div>
       </div>
     </div>
   </section>
@@ -320,7 +322,7 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
         <h2 id="sobreTitulo"></h2>
         <div id="sobreTexto"></div>
         <ul class="difs" id="difs"></ul>
-        <span class="selo-metodo">✦ Formada no <em>Método Profissão do Futuro</em> · aluna da Rafa Chagas</span>
+        <span class="selo-metodo">✦ Conteúdo que <em>conecta</em></span>
       </div>
     </div>
   </section>
@@ -384,7 +386,7 @@ section{padding:96px 0;scroll-margin-top:var(--menu)}
 </main>
 
 <footer class="rodape">
-  <div class="wrap"><span><b id="rodNome"></b></span><span>UGC creator · aluna da Rafa Chagas</span></div>
+  <div class="wrap"><span><b id="rodNome"></b></span><span>UGC creator</span></div>
 </footer>
 
 <a class="zap-fixo" id="zapFixo" target="_blank" rel="noopener" aria-label="Falar comigo"></a>
@@ -420,6 +422,8 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function slug(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
 function el(id){return document.getElementById(id);}
 function lacuna(tipo,dica){return '<div class="lacuna">'+ICO[tipo]+'<span class="dica">'+esc(dica)+'</span></div>';}
+function ytId(p){var m=String(p||'').match(/(?:youtube\.com\/(?:shorts\/|embed\/|watch\?(?:.*&)?v=)|youtu\.be\/)([\w-]{11})/i);return m?m[1]:'';}
+function ytEmbed(id,extra){return 'https://www.youtube.com/embed/'+id+'?playsinline=1&rel=0&modestbranding=1'+(extra||'');}
 function linkExterno(p){return /^https?:\/\//i.test(p)||/instagram\.com|tiktok\.com|drive\.google|youtu/i.test(p);}
 var faltando = []; // lista do que falta, mostrada no console
 
@@ -451,6 +455,13 @@ function videoHTML(v,opc){
   var cam = String(v.video||'').trim();
   var dica = opc.dica||'Coloque aqui o vídeo .mp4 vertical (9:16)';
   var extra = v.res ? '<span class="res">'+esc(v.res)+'</span>' : '';
+  var yt = ytId(cam);
+  if(yt){ /* Vídeo do YouTube: mostra a capa dele e toca no player do YouTube (as visualizações contam no seu canal) */
+    var thumb = v.capa ? v.capa : 'https://i.ytimg.com/vi/'+yt+'/maxresdefault.jpg';
+    return '<div class="vid yt" data-yt="'+yt+'" data-titulo="'+esc(v.titulo||yt)+'"'+(opc.auto?' data-auto="1"':'')+'>'+
+      '<img class="thumb" src="'+esc(thumb)+'" alt="'+esc(v.titulo||'')+'" loading="lazy" draggable="false">'+
+      extra+'<span class="play">'+ICO.play+'</span></div>';
+  }
   if(!cam || linkExterno(cam)){
     if(cam) faltando.push('link não toca na tag video, falta o .mp4 de: '+(v.titulo||cam));
     else faltando.push('vídeo vazio: '+(v.titulo||opc.onde||''));
@@ -523,7 +534,7 @@ function montar(){
       '<div class="nicho-cab"><div class="nome"><h3>'+esc(n.nome)+'</h3><span class="qtd"></span><span class="tag minimo" hidden>mínimo 3 vídeos: com menos, tire o nicho</span></div>'+
       '<div class="setas"><button class="seta ant" aria-label="Vídeos anteriores de '+esc(n.nome)+'">'+ICO.esq+'</button><button class="seta prox" aria-label="Próximos vídeos de '+esc(n.nome)+'">'+ICO.dir+'</button></div></div>'+
       '<div class="trilho">'+vids.map(function(v){
-        return '<div class="vcard">'+videoHTML(v,{dica:'Vídeo de '+n.nome+' em .mp4. Salve em midia/nichos/'+s+'/',onde:n.nome})+
+        return '<div class="vcard">'+videoHTML(v,{dica:v.video?'Falta o arquivo '+v.video:'Vídeo de '+n.nome+' em .mp4. Salve em midia/nichos/'+s+'/',onde:n.nome})+
           (v.titulo||v.formato ? '<h3>'+esc(v.titulo)+'</h3><p class="meta">'+esc(v.formato)+'</p>' : '')+'</div>';
       }).join('')+'</div></div>';
   }).join('');
@@ -602,6 +613,46 @@ function suave(){return matchMedia('(prefers-reduced-motion: reduce)').matches?'
 /* Vídeos: só o 1º destaque toca sozinho; os outros tocam ao passar o mouse (computador); clique abre o player */
 function ligarVideos(){
   var temMouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  /* Capas do YouTube: se não tiver a versão grande, usa a menor */
+  document.querySelectorAll('.vid.yt img.thumb').forEach(function(img){
+    var id = img.parentNode.dataset.yt;
+    function menor(){ if(!img.dataset.f){ img.dataset.f='1'; img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'; } }
+    img.addEventListener('error',menor);
+    img.addEventListener('load',function(){ if(img.naturalWidth<=120) menor(); });
+  });
+  /* 1º destaque do YouTube: toca sozinho, sem som, quando aparece na tela */
+  /* Aberto com dois cliques (file://), o YouTube recusa tocar dentro da página (Erro 153).
+     Nesse caso não carrega o player e o clique abre o vídeo no YouTube. Publicado, toca normal. */
+  var semPlayer = location.protocol === 'file:';
+  document.querySelectorAll('.vid.yt[data-auto]').forEach(function(box){
+    if(semPlayer || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(!e.isIntersecting || box.querySelector('iframe')) return;
+      var f = ytFrame(box.dataset.yt,'&autoplay=1&mute=1&loop=1&controls=0&playlist='+box.dataset.yt, box.dataset.titulo);
+      f.tabIndex = -1;
+      f.style.opacity = '0'; /* a capa fica aparecendo até o vídeo começar */
+      f.addEventListener('load',function(){ setTimeout(function(){ f.style.opacity = '1'; },900); });
+      box.appendChild(f); io.disconnect();
+    }); },{threshold:.4});
+    io.observe(box);
+  });
+  /* Clique: o vídeo toca ali mesmo no card, com som e controles (sem abrir tela por cima) */
+  document.querySelectorAll('.vid[data-yt]').forEach(function(box){
+    box.addEventListener('click',function(){
+      var tr = box.closest('.trilho');
+      if(tr && tr.dataset.moveu) return;
+      if(box.classList.contains('tocando')) return;
+      if(semPlayer){ window.open('https://www.youtube.com/shorts/'+box.dataset.yt,'_blank','noopener'); medir(box.dataset.titulo); return; }
+      document.querySelectorAll('.vid.tocando').forEach(pararCard);
+      var velho = box.querySelector('iframe'); if(velho) velho.remove();
+      var f = ytFrame(box.dataset.yt,'&autoplay=1', box.dataset.titulo);
+      f.style.opacity = '0'; /* a capa continua aparecendo enquanto o vídeo carrega */
+      f.addEventListener('load',function(){ setTimeout(function(){ f.style.opacity = '1'; },600); });
+      box.appendChild(f);
+      box.classList.add('tocando');
+      medir(box.dataset.titulo);
+    });
+  });
   document.querySelectorAll('.vid[data-src]').forEach(function(box){
     var v = box.querySelector('video');
     if(box.dataset.auto){
@@ -624,22 +675,46 @@ function ligarVideos(){
   el('player').addEventListener('click',function(e){ if(e.target===this) fecharPlayer(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !el('player').hidden) fecharPlayer(); });
 }
+function ytFrame(id,extra,titulo){
+  var f = document.createElement('iframe');
+  f.src = ytEmbed(id,extra);
+  f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.title = titulo||'Vídeo';
+  return f;
+}
+function pararCard(box){ var f = box.querySelector('iframe'); if(f) f.remove(); box.classList.remove('tocando'); }
+/* Métrica: qual vídeo foi aberto (só se o Umami estiver carregado, pra nunca quebrar a página) */
+function medir(titulo){ try{ if(window.umami && typeof window.umami.track==='function'){ window.umami.track(slug('video-'+titulo).slice(0,50)); } }catch(e){} }
 var ultimoFoco = null;
-function abrirPlayer(src,titulo){
+function abrirPlayer(src,titulo,yt){
   var pv = el('playerVideo');
   ultimoFoco = document.activeElement;
   document.querySelectorAll('.vid video').forEach(function(v){ if(!v.parentNode.dataset.auto) v.pause(); });
-  pv.src = src; pv.muted = false; pv.currentTime = 0;
+  if(yt){
+    pv.hidden = true;
+    var f = document.createElement('iframe');
+    f.id = 'playerYT';
+    f.src = ytEmbed(yt,'&autoplay=1');
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.allowFullscreen = true;
+    f.title = titulo;
+    el('player').appendChild(f);
+  } else {
+    pv.hidden = false;
+    pv.src = src; pv.muted = false; pv.currentTime = 0;
+    pv.play().catch(function(){});
+  }
   el('player').hidden = false;
   document.body.style.overflow = 'hidden';
-  pv.play().catch(function(){});
   el('fecha').focus();
-  /* Métrica: qual vídeo foi aberto (só se o Umami estiver carregado) */
-  try{ if(window.umami && typeof window.umami.track==='function'){ window.umami.track(slug('video-'+titulo).slice(0,50)); } }catch(e){}
+  medir(titulo);
 }
 function fecharPlayer(){
   var pv = el('playerVideo');
-  pv.pause(); pv.removeAttribute('src'); pv.load();
+  var f = el('playerYT'); if(f) f.remove();
+  pv.pause(); if(pv.getAttribute('src')){ pv.removeAttribute('src'); pv.load(); }
   el('player').hidden = true;
   document.body.style.overflow = '';
   if(ultimoFoco) ultimoFoco.focus();
@@ -718,8 +793,8 @@ var DADOS = {
   whatsapp: "(19) 99817-5350",
   // E-mail de contato (usado se não tiver WhatsApp)
   email: "ugcbrunamafra@gmail.com",
-  // Endereço do site depois de publicado (lembre de trocar também o MEU-LINK lá no topo, nas tags og:)
-  site: "",
+  // Endereço do site depois de publicado (se mudar, troque também nas tags og: lá no topo)
+  site: "https://bybrunamafra.github.io/portfolio/",
   // Endereço do formulário do Formspree, ex.: "https://formspree.io/f/abcdwxyz". Vazio = o formulário não aparece
   formspree: "",
   // ID do site no Umami (métricas), ex.: "1a2b3c4d-....". Vazio = sem métricas
@@ -727,7 +802,7 @@ var DADOS = {
   // Sua cidade (aparece na dica do Sobre mim)
   cidade: "Americana",
   // Linha da capa: "UGC creator de ..."
-  nichosResumo: "beleza, skincare, maquiagem, cabelo e moda",
+  nichosResumo: "selfcare, haircare, moda, fitness e casa",
   // Frase curta do que você faz pela marca
   frase: "Conteúdos autênticos que geram desejo, conexão e intenção de compra.",
   // Os 3 números da capa
@@ -741,7 +816,9 @@ var DADOS = {
   fotoSobre: "midia/sobre.jpg",
   // Texto do Sobre mim, em 1ª pessoa. Cada item é um parágrafo. Vazio = espaço listrado com dica
   sobreTexto: [
-    ""
+    "Tenho 30 anos, moro em Americana, sou engenheira civil, mãe de pet e apaixonada por transformar o simples em especial.",
+    "Vivo entre a rotina estruturada da engenharia e a liberdade criativa das redes. É essa mistura que me faz entregar diferente.",
+    "Já lotei as reservas de uma pousada com vídeos, e uma permuta de 2024 virou parceria contínua: quando o conteúdo funciona, a marca volta e cresce comigo."
   ],
   // Os 3 diferenciais (check preto no Sobre mim)
   diferenciais: [
@@ -749,57 +826,78 @@ var DADOS = {
     { titulo: "Roteiro meu, aprovado antes de gravar", texto: "A marca aprova o roteiro e não tem surpresa na entrega." },
     { titulo: "Edição pronta pra anúncio", texto: "Gancho forte nos primeiros segundos e som tratado." }
   ],
-  // Seus 3 MELHORES vídeos (não os mais recentes). O 1º é o mais forte: fica com contorno roxo e toca sozinho.
+  // Seus 3 MELHORES vídeos (não os mais recentes). O 1º é o mais forte: fica com contorno e toca sozinho.
   // formato: ADS, review, unboxing, tutorial ou nativo · res: resultado real (ex.: "116 vendas"), ou "" se não tiver
-  // capa: imagem opcional que aparece antes do vídeo tocar (ex.: "midia/destaques/1.jpg")
+  // video: link do YouTube (shorts ou youtu.be) OU caminho de um .mp4 na pasta midia (ex.: "midia/destaques/1.mp4")
+  // capa: imagem opcional no lugar da capa do YouTube (ex.: "midia/destaques/1.jpg")
   destaques: [
-    { titulo: "", nicho: "", formato: "", video: "midia/destaques/1.mp4", capa: "", res: "" },
-    { titulo: "", nicho: "", formato: "", video: "midia/destaques/2.mp4", capa: "", res: "" },
-    { titulo: "", nicho: "", formato: "", video: "midia/destaques/3.mp4", capa: "", res: "" }
+    { titulo: "Dotz", nicho: "", formato: "", video: "https://youtube.com/shorts/eseOPF4jSts", capa: "", res: "" },
+    { titulo: "Dermachem", nicho: "", formato: "", video: "https://youtube.com/shorts/ho7DLzH4vOo", capa: "", res: "" },
+    { titulo: "MAC", nicho: "", formato: "", video: "https://youtube.com/shorts/LktXlsWZekk", capa: "", res: "" }
   ],
   // Nichos: cada um com nome e lista de vídeos (mínimo 3; com menos, tire o nicho).
-  // Pra mais vídeos, copie uma linha e troque o número do arquivo. Link do link: ?c=nome-do-nicho (ex.: ?c=casa-e-decoracao)
+  // video: link do YouTube OU caminho de um .mp4. Pra mais vídeos, copie uma linha. Link direto pro nicho: ?c=nome-do-nicho (ex.: ?c=tiktok-shop)
   nichos: [
-    { nome: "Beleza", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/beleza/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/beleza/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/beleza/3.mp4" } ] },
-    { nome: "Skincare", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/skincare/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/skincare/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/skincare/3.mp4" } ] },
-    { nome: "Maquiagem", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/maquiagem/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/maquiagem/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/maquiagem/3.mp4" } ] },
-    { nome: "Cabelo", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/cabelo/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/cabelo/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/cabelo/3.mp4" } ] },
+    { nome: "TikTok Shop", videos: [
+      { titulo: "Rituária", formato: "", video: "https://youtube.com/shorts/Ee_1khPphtQ" },
+      { titulo: "Aura Beauty", formato: "", video: "https://youtube.com/shorts/-JGhcOr8mUI" },
+      { titulo: "Potinho", formato: "", video: "https://youtube.com/shorts/BwbH1lWeoMs" } ] },
+    { nome: "Selfcare", videos: [
+      { titulo: "L'Oréal", formato: "", video: "https://youtube.com/shorts/EZk_i3mIS3o" },
+      { titulo: "Garnier hidratante", formato: "", video: "https://youtube.com/shorts/VGfZIeJ6NGQ" },
+      { titulo: "Isntree", formato: "", video: "https://youtube.com/shorts/ibHRzAc09GU" },
+      { titulo: "Rituária", formato: "", video: "https://youtube.com/shorts/o3XhSAvpCE0" },
+      { titulo: "The Ordinary", formato: "", video: "https://youtube.com/shorts/sDSJZlK0NYA" },
+      { titulo: "Quintal", formato: "", video: "https://youtube.com/shorts/YybGW2j2hoo" },
+      { titulo: "Lumina", formato: "", video: "https://youtube.com/shorts/QILpyq6EFbM" },
+      { titulo: "Nervocalm", formato: "", video: "https://youtube.com/shorts/Nw4DyX63pRE" },
+      { titulo: "Dita Cuja", formato: "", video: "https://youtube.com/shorts/jnZlKAG1rRs" },
+      { titulo: "Chocolife", formato: "", video: "https://youtube.com/shorts/v2L94EZzJKo" } ] },
     { nome: "Moda", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/moda/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/moda/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/moda/3.mp4" } ] },
-    { nome: "Casa e decoração", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/casa-e-decoracao/3.mp4" } ] },
+      { titulo: "Calça", formato: "", video: "https://youtu.be/1sb_KTnJnNo" },
+      { titulo: "Penteado com laço", formato: "", video: "https://youtube.com/shorts/WUGancFZ8ZM" },
+      { titulo: "Tênis", formato: "", video: "https://youtube.com/shorts/Szt93Lx5_n0" },
+      { titulo: "Fit check", formato: "", video: "https://youtube.com/shorts/vVmgiDwr78c" },
+      { titulo: "1 calça, 3 looks", formato: "", video: "https://youtube.com/shorts/rZG4Ke6prjU" },
+      { titulo: "DNA", formato: "", video: "https://youtube.com/shorts/XuenCBFxyN0" } ] },
+    { nome: "Haircare", videos: [
+      { titulo: "Soft Hair", formato: "", video: "https://youtube.com/shorts/5ow8OuTg2mw" },
+      { titulo: "L'Oréal Professionnel", formato: "", video: "https://youtube.com/shorts/ePaMjJv66rw" },
+      { titulo: "Tout Lissie", formato: "", video: "https://youtube.com/shorts/6FtoSAnoRI0" },
+      { titulo: "Eudora", formato: "", video: "https://youtube.com/shorts/y81mHEdL-00" },
+      { titulo: "Lançamento Braé", formato: "", video: "https://youtube.com/shorts/e3L-YPk9ECk" },
+      { titulo: "Dellara", formato: "", video: "https://youtube.com/shorts/KNhhQlZMLHE" },
+      { titulo: "Ecosmetics", formato: "", video: "https://youtube.com/shorts/mCrwPx5b-_A" },
+      { titulo: "Muriel", formato: "", video: "https://youtube.com/shorts/78VDbPduNB0" },
+      { titulo: "Dove", formato: "", video: "https://youtube.com/shorts/3uCaJOaf33c" } ] },
     { nome: "Fitness", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/fitness/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/fitness/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/fitness/3.mp4" } ] },
+      { titulo: "Garrafinha tripé", formato: "", video: "https://youtu.be/eS7E1BJRQA4" },
+      { titulo: "Evento de corrida", formato: "", video: "https://youtube.com/shorts/nNqAU_lxOnQ" },
+      { titulo: "Damme Fit", formato: "", video: "https://youtube.com/shorts/smpMwkyLC50" },
+      { titulo: "Look fitness Voga", formato: "", video: "https://youtube.com/shorts/ZJHyDv7TbNw" },
+      { titulo: "Thermolife", formato: "", video: "https://youtube.com/shorts/sP39ipy9PuM" } ] },
+    { nome: "Travel", videos: [
+      { titulo: "Pousada Maluá", formato: "", video: "https://youtube.com/shorts/DIKuoKDh45c" },
+      { titulo: "Airbnb São Paulo", formato: "", video: "https://youtube.com/shorts/uRHwEwF1Qbk" },
+      { titulo: "Cabelo", formato: "", video: "https://youtube.com/shorts/BBIVxCZ0ygA" },
+      { titulo: "Necessaire", formato: "", video: "https://youtube.com/shorts/QDGKUpiIymo" } ] },
+    { nome: "Imóveis", videos: [
+      { titulo: "102A", formato: "", video: "https://youtube.com/shorts/KhzJPidwJtE" },
+      { titulo: "Reserva", formato: "", video: "https://youtube.com/shorts/9ev5912p3-s" },
+      { titulo: "Aspen", formato: "", video: "https://youtube.com/shorts/YnRzJQ57kWQ" },
+      { titulo: "Spazio", formato: "", video: "https://youtube.com/shorts/DSQrzgqAUSI" } ] },
     { nome: "Tech", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/tech/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/tech/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/tech/3.mp4" } ] },
-    { nome: "Pet", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/pet/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/pet/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/pet/3.mp4" } ] },
-    { nome: "Viagem", videos: [
-      { titulo: "", formato: "", video: "midia/nichos/viagem/1.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/viagem/2.mp4" },
-      { titulo: "", formato: "", video: "midia/nichos/viagem/3.mp4" } ] }
+      { titulo: "Genera", formato: "", video: "https://youtube.com/shorts/BsqxeuqF9HQ" },
+      { titulo: "Mercado Livre", formato: "", video: "https://youtu.be/8Gs1DBY6Mls" },
+      { titulo: "Méliuz", formato: "", video: "https://youtu.be/3Ak6uN6IwsA" },
+      { titulo: "Brasileirinho", formato: "", video: "https://youtube.com/shorts/Ec_StVOXqJ4" },
+      { titulo: "Seu Influ", formato: "", video: "https://youtube.com/shorts/kzsn8X7lEVI" },
+      { titulo: "Show de pizzaiolo", formato: "", video: "https://youtube.com/shorts/j1N9CFdhVmk" } ] },
+    { nome: "Casa", videos: [
+      { titulo: "Downy", formato: "", video: "https://youtube.com/shorts/mR-ijtEDP3Y" },
+      { titulo: "Veja", formato: "", video: "https://youtube.com/shorts/90fF6mBHtCQ" },
+      { titulo: "Meu Lençol", formato: "", video: "https://youtube.com/shorts/uFZ3NloctRY" },
+      { titulo: "Omo", formato: "", video: "https://youtube.com/shorts/03vDODMUsKc" } ] }
   ],
   // Depoimentos REAIS de marcas (nunca inventar). texto vazio = espaço tracejado com dica
   elogios: [
